@@ -158,6 +158,42 @@ First launch can take longer while browser dependencies are prepared.
 python main.py
 ```
 
+### Run nhanh trên Windows
+
+Bạn có thể mở nhanh CamouFlow bằng file:
+
+```text
+D:\Github\2026.05.31 Camouflow-main\run_quick.bat
+```
+
+File này sẽ ưu tiên dùng `.venv\Scripts\python.exe` nếu có, sau đó fallback sang Python hệ thống.
+
+## Remote API
+
+CamouFlow có module Remote API tối thiểu để công cụ bên ngoài đọc danh sách profile, đọc danh sách scenario và yêu cầu chạy scenario từ xa.
+
+Remote API mặc định **tắt** trong `config.ini`:
+
+```ini
+[remote_api]
+enabled = false
+host = 127.0.0.1
+port = 8765
+api_key = ĐIỀN_API_KEY_CỦA_BẠN_VÀO_ĐÂY
+```
+
+Xem hướng dẫn chi tiết tại:
+
+```text
+docs\remote-api.md
+```
+
+Hướng dẫn cập nhật theo source gốc upstream:
+
+```text
+docs\upstream-update.md
+```
+
 ## Build Windows app
 
 ```bat
